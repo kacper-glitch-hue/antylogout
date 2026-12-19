@@ -1,0 +1,37 @@
+# ============ AntiLogout ============
+
+# Ile sekund trwa walka po ostatnim uderzeniu gracza (PvP)
+combat-duration: 15
+
+# Czy zabijac gracza, ktory wyloguje sie w trakcie walki (jego itemy wypadaja)
+kill-on-logout: true
+
+# Regiony WorldGuard (ID regionow), do ktorych NIE MOZNA wejsc w trakcie walki.
+# Wymaga pluginu WorldGuard. Pusta lista = brak blokady.
+blocked-regions:
+  - spawn
+  - safezone
+
+# Komendy zablokowane w trakcie walki (bez ukosnika)
+blocked-commands:
+  - spawn
+  - home
+  - warp
+  - tpa
+  - tpaccept
+  - back
+
+# Odliczanie walki na action barze
+actionbar: true
+
+# Wiadomosci (kolory przez &). %time% = sekundy, %player% = nick.
+# Pusta wiadomosc ("") = nic sie nie wysyla.
+messages:
+  tagged: "&cJestes w walce! Nie wylogowuj sie przez &e%time% &csekund."
+  ended: "&aWalka zakonczona, mozesz sie bezpiecznie wylogowac."
+  actionbar: "&cWalka: &e%time%s"
+  region-blocked: "&cNie mozesz tu wejsc podczas walki!"
+  command-blocked: "&cNie mozesz uzyc tej komendy podczas walki!"
+  logout-broadcast: "&e%player% &cwylogowal sie w trakcie walki i zostal zabity!"
+  no-permission: "&cBrak uprawnien."
+  reloaded: "&aPrzeladowano konfiguracje."
