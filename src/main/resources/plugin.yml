@@ -1,0 +1,18 @@
+name: AntiLogout
+version: ${project.version}
+main: pl.antylogout.AntiLogoutPlugin
+api-version: '1.21'
+description: Antylogout - walka PvP, blokada regionow WorldGuard
+softdepend: [WorldGuard]
+commands:
+  antylogout:
+    description: Zarzadzanie antylogoutem
+    usage: /antylogout <reload|check|clear|tag>
+    aliases: [alg, combat]
+permissions:
+  antylogout.admin:
+    description: Dostep do komendy /antylogout
+    default: op
+  antylogout.bypass:
+    description: Gracz nie jest oznaczany walka i nie dostaje antylogoutu
+    default: false
